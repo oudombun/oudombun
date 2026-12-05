@@ -1,47 +1,34 @@
-<p align="center">
-  <img src="./assets/cover-thompson.png" height="200"/>
-</p>
-<hr>
+# Bun Monyoudom (Oudom)
 
+**Senior Android & Mobile Engineer** · Phnom Penh, Cambodia
 
-  <h1 align="center">Hi <img src="./assets/Hi.gif" width="30px">, I'm <a href="https://oudombun.com" target="_blank">
-         Oudom</a></h1>
+6 years building production mobile apps across **banking, travel, and retail**. Focused on **Kotlin, Jetpack Compose, multi-module Clean Architecture, offline-first data layers, and mobile security SDKs** (SSL pinning, payload encryption, request signing). Currently leading mobile engineering for a retail app serving **48K+ MAU / 6K+ DAU**, alongside independent native Android products.
 
-<h3 align="center">A passionate Mobile App developer</h3>
+[Portfolio (monyoudom.com)](https://monyoudom.com) · [LinkedIn](https://www.linkedin.com/in/bun-monyoudom-87ba58187/) · [Email](mailto:oudombun262@gmail.com)
 
- <a target="_blank" align="center">
-  <img align="right" top="500" height="300" width="400" alt="GIF" src="./assets/me.gif">
-  </a>
-  <ul>
-      <!-- <li>
-        <p>🔭 I’m currently working in <a href="https://www.canadiabank.com.kh" target="blank">Canadia Bank PLC</a></p>
-      </li> -->
-      <li>
-        <p>🌱 I’m currently Working on Mobile App(Android/Flutter)</p>
-      </li>
-      <li>
-        <p>💬 Ask me about <strong>Android &amp; Flutter</strong></p>
-      </li>
-      <li>
-        <p>📫 How to reach me <strong><a href="mailto:oudombun262@gmail.com">oudombun262@gmail.com</a></strong></p>
-      </li>
-      <li>
-        <p>📄 Know about my experiences <a href="https://monyoudom.com" target="blank">monyoudom.com</a></p>
-        <br>
-        <h3 align="center"> <img src="./assets/giphy(1).gif" width="30" height="30" style="margin-right: 10px;">Connect with me 🤝 </h3>
-      </li>
-  </ul>
-  <p align="center">
-  </p>
- <div align="center" class="icons-social" style="margin-left: 10px;">
-         <a style="margin-left: 10px;" target="_blank" href="https://www.linkedin.com/in/bun-monyoudom-87ba58187/">
-          <img src="./assets/linkedin--v2.png"/>
-         </a>
-         <a style="margin-left: 10px;" target="_blank" href="https://github.com/oudombun">
-          <img src="./assets/github--v1.png"/>
-         </a>
-      </div>
-      <p></p>
-<hr>
-  <p>Author: <a href="https://github.com/oudombun" target="_blank" rel="noopener">Oudom Bun</a></p>
-  <p>Last Edited on: 15/02/2024</p>
+---
+
+### Core Stack
+
+| Area | Technologies |
+|---|---|
+| **Android & UI** | Kotlin, Jetpack Compose, Navigation, Coroutines, StateFlow / SharedFlow |
+| **Architecture** | Clean Architecture, MVVM / MVI, Multi-Module, Gradle `build-logic` Convention Plugins |
+| **DI & Data** | Hilt, Koin, Dagger 2, Room, DataStore, Paging 3, WorkManager, Retrofit / OkHttp |
+| **Security** | SSL Certificate Pinning, Android Keystore, AES/RSA Encryption SDKs, Request Signing |
+| **Cross-Platform & DevOps** | Flutter / Dart, Native MethodChannels, GitHub Actions CI/CD, Firebase, Parse Server |
+
+---
+
+### Selected Public Work
+
+| Project | Highlights | Links |
+|---|---|---|
+| **[multi-modules-architecture](https://github.com/oudombun/multi-modules-architecture)** | Modular Android architecture using Kotlin 2.x, KSP, Hilt, Jetpack Compose & `build-logic` convention plugins | [GitHub](https://github.com/oudombun/multi-modules-architecture) |
+| **[Rent or Buy Calculator](https://github.com/oudombun/rent-vs-buy-calculator)** | Production financial comparison app migrated from Flutter to native **Jetpack Compose** & StateFlow | [Google Play](https://play.google.com/store/apps/details?id=com.oudombun.rentvsown) · [GitHub](https://github.com/oudombun/rent-vs-buy-calculator) |
+| **[Chelfy](https://github.com/oudombun/food-recipe-app)** | Offline-ready recipe & meal planner with **Hilt, Room, DataStore, StateFlow & SharedFlow** | [Google Play](https://play.google.com/store/apps/details?id=com.oudombun.chelfy) · [GitHub](https://github.com/oudombun/food-recipe-app) |
+| **[android-ci-github-action](https://github.com/oudombun/android-ci-github-action)** | Automated Android debug APK & release App Bundle workflows via GitHub Actions | [GitHub](https://github.com/oudombun/android-ci-github-action) |
+
+---
+
+*More case studies & commercial work (delivery, loyalty, banking, travel, AI RAG): **[monyoudom.com](https://monyoudom.com)***
