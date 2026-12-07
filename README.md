@@ -1,6 +1,6 @@
 ### Hi, I'm Oudom
 
-Android & mobile engineer based in Phnom Penh, Cambodia (6+ years).
+Android & Mobile engineer based in Phnom Penh, Cambodia.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-monyoudom.com-EA580C?style=flat)](https://monyoudom.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bun-monyoudom-87ba58187/)
